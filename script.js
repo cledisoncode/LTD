@@ -55,6 +55,14 @@ const ltdTeamMembers = [
     photo: 'assets/img_integrantes/perfil_matheus_martins.jpeg', 
     linkedin: 'www.linkedin.com/in/matheusmarmartins'
   },
+  { name: 'Letícia Queiroz', 
+    photo: 'assets/img_integrantes/perfil_leticia.jpeg', 
+    linkedin: 'http://www.linkedin.com/in/let%C3%ADcia-queiroz-' 
+  },
+  { name: 'Layse Santos', 
+    photo: 'assets/img_integrantes/perfil_layse.jpeg', 
+    linkedin: 'https://www.linkedin.com/in/layse-santos-1348031b4' 
+  }
 ];
 
 const photoMarkup = (photo, name, extra = '') => photo
